@@ -1,0 +1,4 @@
+*.bak
+*~*
+*before-clean*
+.DS_Store
